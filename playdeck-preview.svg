@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-label="PlayDeck Browser Game Hub preview">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#061421" />
+      <stop offset="55%" stop-color="#0b2236" />
+      <stop offset="100%" stop-color="#112e42" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#00abf0" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#00abf0" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00abf0" />
+      <stop offset="100%" stop-color="#7ee2ff" />
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#bg)" />
+  <rect width="1200" height="720" fill="url(#glow)" />
+
+  <!-- Subtle background grid -->
+  <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+    <line x1="0" y1="120" x2="1200" y2="120" />
+    <line x1="0" y1="240" x2="1200" y2="240" />
+    <line x1="0" y1="360" x2="1200" y2="360" />
+    <line x1="0" y1="480" x2="1200" y2="480" />
+    <line x1="0" y1="600" x2="1200" y2="600" />
+    <line x1="200" y1="0" x2="200" y2="720" />
+    <line x1="400" y1="0" x2="400" y2="720" />
+    <line x1="600" y1="0" x2="600" y2="720" />
+    <line x1="800" y1="0" x2="800" y2="720" />
+    <line x1="1000" y1="0" x2="1000" y2="720" />
+  </g>
+
+  <!-- Tic-Tac-Toe Card -->
+  <rect x="430" y="95" width="340" height="340" rx="28" fill="#081b29" fill-opacity="0.82" stroke="#00abf0" stroke-opacity="0.35" stroke-width="2" />
+
+  <!-- Board lines -->
+  <g stroke="#3c607a" stroke-width="6" stroke-linecap="round">
+    <line x1="543" y1="130" x2="543" y2="400" />
+    <line x1="657" y1="130" x2="657" y2="400" />
+    <line x1="465" y1="208" x2="735" y2="208" />
+    <line x1="465" y1="322" x2="735" y2="322" />
+  </g>
+
+  <!-- X marks (diagonal win) -->
+  <g stroke="#00abf0" stroke-width="11" stroke-linecap="round" filter="url(#softGlow)">
+    <!-- Top-left X -->
+    <line x1="484" y1="149" x2="522" y2="187" />
+    <line x1="522" y1="149" x2="484" y2="187" />
+    <!-- Center X -->
+    <line x1="581" y1="246" x2="619" y2="284" />
+    <line x1="619" y1="246" x2="581" y2="284" />
+    <!-- Bottom-right X -->
+    <line x1="678" y1="343" x2="716" y2="381" />
+    <line x1="716" y1="343" x2="678" y2="381" />
+  </g>
+
+  <!-- O marks -->
+  <g fill="none" stroke="#ededed" stroke-width="10" stroke-opacity="0.92">
+    <!-- Top-right O -->
+    <circle cx="697" cy="168" r="21" />
+    <!-- Bottom-left O -->
+    <circle cx="503" cy="362" r="21" />
+  </g>
+
+  <!-- Winning diagonal beam -->
+  <line x1="478" y1="143" x2="722" y2="387" stroke="url(#beam)" stroke-width="5" stroke-linecap="round" stroke-opacity="0.8" filter="url(#softGlow)" />
+
+  <!-- Title & subtitle -->
+  <text x="600" y="520" text-anchor="middle" fill="#ededed" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="1">PlayDeck</text>
+  <text x="600" y="566" text-anchor="middle" fill="#9bc2db" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="24" font-weight="500">Browser Game Hub · X &amp; O · 4 AI Levels</text>
+
+  <!-- Pill badges -->
+  <g font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" text-anchor="middle">
+    <rect x="378" y="600" width="136" height="38" rx="19" fill="#00abf0" fill-opacity="0.14" stroke="#00abf0" stroke-opacity="0.45" />
+    <text x="446" y="625" fill="#7ee2ff">ES Modules</text>
+
+    <rect x="532" y="600" width="136" height="38" rx="19" fill="#00abf0" fill-opacity="0.14" stroke="#00abf0" stroke-opacity="0.45" />
+    <text x="600" y="625" fill="#7ee2ff">Minimax AI</text>
+
+    <rect x="686" y="600" width="136" height="38" rx="19" fill="#00abf0" fill-opacity="0.14" stroke="#00abf0" stroke-opacity="0.45" />
+    <text x="754" y="625" fill="#7ee2ff">GitHub Pages</text>
+  </g>
+</svg>
